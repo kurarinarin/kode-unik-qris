@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kode Unik & QRIS 1.2.0\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "24 hours"
+msgstr "24 jam"
+
+#, php-format
+msgid "AMOUNT TO PAY: %s"
+msgstr "TOTAL YANG HARUS DIBAYAR: %s"
+
+msgid "Adds a unique payment code and a QRIS display to WooCommerce's built-in \"Direct bank transfer\" method. For stores that accept bank transfers and QRIS without a payment gateway."
+msgstr "Menambahkan kode unik pembayaran dan tampilan QRIS pada metode \"Direct bank transfer\" bawaan WooCommerce. Cocok untuk toko yang menerima transfer bank dan QRIS tanpa payment gateway."
+
+msgid "Amount to pay:"
+msgstr "Total yang harus dibayar:"
+
+#, php-format
+msgid "Bank accounts are set in %s."
+msgstr "Rekening bank diatur di %s."
+
+msgid "Choose QRIS image"
+msgstr "Pilih gambar QRIS"
+
+msgid "Choose from Media"
+msgstr "Pilih dari Media"
+
+msgid "Leave empty if you do not use QRIS."
+msgstr "Kosongkan jika tidak memakai QRIS."
+
+#, php-format
+msgid "Make sure the recipient is %s."
+msgstr "Pastikan nama penerima %s."
+
+msgid "Or transfer to the following account:"
+msgstr "Atau transfer ke rekening berikut:"
+
+#, php-format
+msgid "Order number: %s."
+msgstr "Nomor pesanan: %s."
+
+msgid "Pay with QRIS"
+msgstr "Bayar dengan QRIS"
+
+msgid "Payment deadline"
+msgstr "Batas waktu pembayaran"
+
+#, php-format
+msgid "Payment deadline: %s."
+msgstr "Batas waktu pembayaran: %s."
+
+msgid "Please pay exactly the amount above, including the unique code, so we can match your payment right away."
+msgstr "Mohon bayar persis sesuai nominal di atas, termasuk kode unik, agar pembayaran Anda bisa langsung kami cocokkan."
+
+msgid "Please pay exactly the amount above, including the unique code."
+msgstr "Mohon bayar persis sesuai nominal di atas, termasuk kode unik."
+
+msgid "QRIS image"
+msgstr "Gambar QRIS"
+
+msgid "QRIS merchant name"
+msgstr "Nama merchant QRIS"
+
+msgid "Remove"
+msgstr "Hapus"
+
+msgid "Save settings"
+msgstr "Simpan pengaturan"
+
+msgid "Scan with any mobile banking or e-wallet app."
+msgstr "Scan dengan aplikasi m-banking atau e-wallet apa pun."
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Shown to customers as written. Match it with \"Hold stock\" in WooCommerce → Settings → Products → Inventory (1440 minutes = 24 hours)."
+msgstr "Ditampilkan ke pembeli apa adanya. Samakan dengan \"Hold stock\" di WooCommerce → Settings → Products → Inventory (1440 menit = 24 jam)."
+
+msgid "The name customers see when they scan the QRIS, so they know they are paying the right recipient."
+msgstr "Nama yang muncul saat pembeli memindai QRIS, agar pembeli yakin membayar ke penerima yang benar."
+
+#, php-format
+msgid "Then enter exactly %s."
+msgstr "Lalu ketik nominal persis %s."
+
+#, php-format
+msgid "This plugin adds a unique code (%1$s–%2$s) to every order and shows QRIS for the Direct bank transfer method."
+msgstr "Plugin ini menambahkan kode unik (%1$s–%2$s) ke setiap pesanan dan menampilkan QRIS untuk metode Direct bank transfer."
+
+msgid "Unique payment code"
+msgstr "Kode unik pembayaran"
+
+msgid "Use this image"
+msgstr "Gunakan gambar ini"
+
